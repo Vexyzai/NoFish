@@ -1,0 +1,59 @@
+/* Popup styles */
+:root {
+  --green: #16a34a;
+  --yellow: #ca8a04;
+  --red: #dc2626;
+  --fg: #e5e7eb;
+  --muted: #9ca3af;
+  --bg: #0b1220;
+  --surface: #111827;
+  --border: #334155;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+#app { min-width: 300px; max-width: 380px; padding: 0; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 12px; border-bottom: 1px solid var(--border);
+}
+.brand { display: flex; align-items: center; gap: 8px; }
+.logo-dot { width: 8px; height: 8px; border-radius: 50%; background: #0ea5e9; }
+.brand-name { font-weight: 600; font-size: 13px; }
+
+.chip { font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
+.chip-safe { color: var(--green); border-color: rgba(22,163,74,.35); background: rgba(22,163,74,.08); }
+.chip-unsure { color: var(--yellow); border-color: rgba(202,138,4,.35); background: rgba(202,138,4,.10); }
+.chip-phish { color: var(--red); border-color: rgba(220,38,38,.35); background: rgba(220,38,38,.08); }
+.chip-neutral { color: var(--muted); }
+
+.main { padding: 12px; display: grid; gap: 10px; }
+.row { display: flex; gap: 12px; align-items: center; }
+.col { display: grid; gap: 2px; }
+
+.state-icon { width: 16px; height: 16px; border-radius: 50%; background: #475569; box-shadow: inset 0 0 0 2px #334155; }
+.state-safe { background: var(--green); box-shadow: inset 0 0 0 2px rgba(22,163,74,.25); }
+.state-unsure { background: var(--yellow); box-shadow: inset 0 0 0 2px rgba(202,138,4,.25); }
+.state-phish { background: var(--red); box-shadow: inset 0 0 0 2px rgba(220,38,38,.25); }
+
+.headline { font-weight: 600; font-size: 14px; }
+.url { color: var(--muted); font-size: 12px; }
+
+.details { color: var(--muted); font-size: 12px; }
+.reasons { margin: 0; padding-left: 16px; display: grid; gap: 4px; }
+.reasons li { color: var(--fg); font-size: 12px; }

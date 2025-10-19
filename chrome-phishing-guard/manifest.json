@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "NoFish: Phishing Domain Detector",
+  "version": "0.1.0",
+  "description": "Detects suspicious or lookalike domains and shows a warning banner.",
+  "permissions": ["tabs"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/common.js", "src/content.js"],
+      "css": ["src/styles.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "NoFish",
+    "default_popup": "src/popup.html"
+  }
+}

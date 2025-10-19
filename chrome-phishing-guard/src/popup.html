@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NoFish</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app" class="card">
+      <header class="header">
+        <div class="brand">
+          <span class="logo-dot" aria-hidden="true"></span>
+          <span class="brand-name">NoFish</span>
+        </div>
+        <span id="levelChip" class="chip chip-neutral">Checking…</span>
+      </header>
+      <main class="main">
+        <div class="row">
+          <div id="stateIcon" class="state-icon state-neutral" aria-hidden="true"></div>
+          <div class="col">
+            <div id="headline" class="headline">Checking this site…</div>
+            <div id="url" class="url"></div>
+          </div>
+        </div>
+        <div id="details" class="details"></div>
+        <ul id="reasons" class="reasons"></ul>
+      </main>
+    </div>
+    <script src="popup.js" defer></script>
+  </body>
+</html>
