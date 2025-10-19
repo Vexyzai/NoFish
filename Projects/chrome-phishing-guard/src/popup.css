@@ -1,0 +1,33 @@
+/* Popup styles */
+:root {
+  --green: #22c55e;
+  --yellow: #eab308;
+  --red: #ef4444;
+  --fg: #111827;
+  --muted: #6b7280;
+  --bg: #ffffff;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+#app { min-width: 280px; max-width: 360px; padding: 12px; }
+
+.status { display: flex; gap: 12px; align-items: center; }
+
+.indicator {
+  width: 20px; height: 20px; border-radius: 50%;
+  border: 2px solid transparent;
+}
+.indicator-neutral { background: #d1d5db; }
+.indicator-green { background: var(--green); }
+.indicator-yellow { background: var(--yellow); }
+.indicator-red { background: var(--red); }
+
+.headline { font-weight: 600; }
+.details { color: var(--muted); margin-top: 4px; font-size: 12px; }
